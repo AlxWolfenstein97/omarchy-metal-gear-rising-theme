@@ -208,8 +208,7 @@ wrong for you, fork and retune `colors.toml` without guilt.
   logo, official key art, HUD-less Steam store screenshots). **Not affiliated
   with, endorsed by, or sponsored by Konami or PlatinumGames.** Just public
   pixels arranged into an Omarchy theme — no money, no official product.
-- Wallhaven IDs used for key art: `eoo32r` (Shinkawa-style ink Raiden),
-  `nroplj` (orange slash), `gjkgoe` (split visor), `45go30` (blade profile),
+- Wallhaven IDs used for key art: `nroplj` (orange slash), `gjkgoe` (split visor), `45go30` (blade profile),
   `6orlrw` (Jetstream Sam), `2k5ed6` (ripper ink).
 - Steam store shots (Excelsus, blade stance, Mistral, Jetstream courtyard,
   Gekko swarm, visor portrait) and the library hero crop were checked for HUD
