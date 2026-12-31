@@ -58,6 +58,7 @@ Coming back to it later? Pick **Metal Gear Rising** in **Appearance > Theme**.
 | a | Raiden in profile, blade drawn |
 | b | Jetstream Sam with a red blade |
 | c | Raiden in ink, one eye red |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark in steel, cut by a blade |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: blade cuts bring
